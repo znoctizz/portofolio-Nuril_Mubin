@@ -105,7 +105,7 @@ main {
 
 /* Button */
 button {
-    background-color: #1211ca;
+    background-color: #0077ff;
     color: white;
     padding: 10px 20px;
     border: none;
@@ -114,7 +114,7 @@ button {
 }
 
 button:hover {
-    background-color: #3938d2;
+    background-color: #005dc1;
 }
 
 /* Formulir Hubungi Saya */
