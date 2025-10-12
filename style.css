@@ -51,6 +51,12 @@ h2 {
     z-index: 100;
 }
 
+h1 {
+    background: linear-gradient(to right, white, grey);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
 nav ul {
     list-style: none;
     display: flex;
