@@ -47,7 +47,7 @@ h2 {
     align-items: center;
     background-color: blue;
     color: white;
-    padding: 0px 15px;
+    padding: 0px 20px;
     z-index: 100;
 }
 
@@ -105,8 +105,8 @@ main {
     margin-bottom: 1rem;
 }
 
-.fa-html5 { color: black;}
-.fa-css3-alt { color: black;}
+.fa-laptop-code icon { color: black;}
+.fa-chart-line { color: black;}
 .fa-js-square { color: black;}
 
 /* Button */
@@ -151,10 +151,9 @@ input, textarea {
 }
 
 footer {
-    padding: 20px;
-    background-color: #1211ca;
+    padding: 1rem;
+    background-color: blue;
     color: white;
     text-align: center;
     font-weight: bold;
 }
-
